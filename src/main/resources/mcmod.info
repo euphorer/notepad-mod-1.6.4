@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "notepadmod",
+    "name": "Notepad Mod",
+    "description": "A fully-featured in-game notepad for minecraft. Write notes, save them to disk, and access them anytime with a keypress. Features multiline editing, word wrap, text selection, clipboard support, undo/redo, and full keyboard navigation. Built from scratch for Minecraft 1.6.4.",
+    "version": "1.1",
+    "mcversion": "1.6.4",
+    "url": "",
+    "authorList": ["juane"],
+    "credits": "Inspired by chaosthedude's Notes mod for 1.7.10.",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
